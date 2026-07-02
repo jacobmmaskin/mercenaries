@@ -26,7 +26,8 @@ There is one shared deck. **Every card has two uses: deploy it as the unit print
 it face-down in your Ammo Dump for its printed ammo value (1–3).** A card stashed as ammo never
 comes back — the Rifle Team you burn as ammunition is a Rifle Team you'll never field.
 
-- Your **hand** is private. Hand limit 8 (discard down at round end).
+- Your **hand** is private. Hand limit 8: cards over the limit at resolution are auto-stashed
+  into your dump (lowest ammo value first) — the game never stalls waiting for a discard.
 - Your **Ammo Dump** is face-down: everyone sees *how many* cards are in it, nobody knows the
   total value. This is the game's bluffing engine — a fat dump might be 12 ammo or 4.
 - **Paying a cost:** flip cards from your dump totaling *at least* the cost; **overpayment is
@@ -54,14 +55,14 @@ Every round has three beats. **All players act at once; a round never waits for 
 **Attack strength** = sum of committed weapons' ATK (+ bonuses).
 **Defense** = target's printed DEF + ATK of weapons guarding it (+ bonuses).
 
-- If attack **> ** defense: the building is **destroyed** — attacker scores **1 star** and
-  **loots 1 random card** from the defender (hand first, then dump).
-- Multiple players attacking the same target **stack** (uncoordinated dogpiles work; that's the
-  point of the game).
+- Attacks on the same target from any number of players **combine into one assault**. If combined
+  attack **>** defense: the building is **destroyed** — every participant **loots 1 random card**
+  from the defender (hand first, then dump), and the **largest contributor takes the star**.
+  Coordinated dogpiles against the leader are the game working as intended.
 - **Fatigue:** every weapon that attacked or guarded is **tapped** for the next round. Committing
   everything this round means standing naked the next — tempo is a resource.
-- **HQ:** every player has an indestructible HQ (DEF 4). Beating it is a **raid**: loot 2 random
-  cards, no star. **You can never be eliminated.** Losing everything means rebuilding, not watching.
+- **HQ:** every player has an indestructible HQ (DEF 4). Beating it is a **raid**: every
+  participant loots 1 random card (largest contributor loots 2), no star. **You can never be eliminated.** Losing everything means rebuilding, not watching.
 
 Attacks and guards are both secret until resolution — defense is *prediction*. Reading intentions,
 counting tapped weapons, and listening to who's whispering with whom is the actual skill.
@@ -123,8 +124,8 @@ betrayal timing *are* the endgame.
 | Saboteur (S) *(2)* | 4 | 3 | — | One enemy building has DEF 0 this round |
 | Engineer (S) *(1)* | 4 | 2 | — | Untap one of your weapons immediately |
 
-**Setup:** deal 7 cards; each player secretly stashes 2 as their starting dump (first decision of
-the game is already a real one). First contracts flip. Round 1 begins.
+**Setup:** deal 7 cards (round 1 has no supply draw); your opening stash decisions happen live in
+round 1's planning — the first decision of the game is already a real one. First contracts flip.
 
 **Deck exhaustion:** reshuffle discards/destroyed cards. If a game somehow stalls, highest stars
 after round 20 wins (ties: bigger dump).
